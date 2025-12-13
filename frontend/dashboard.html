@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- Main Content -->
+  <main class="dashboard">
+
+    <section class="welcome">
+      <h1>Your To-Do List</h1>
+      <p>Stay productive. Manage your tasks.</p>
+    </section>
+
+    <!-- Add Task -->
+    <section class="todo-form">
+      <form >
+        <input
+          id="addTask"
+          type="text"
+          name="title"
+          placeholder="Enter a new task..."
+          required
+        /> 
+        <button id="submitTask"  type="submit">Add</button>
+      </form>
+    </section>
+
+    <!-- Task List -->
+    <section class="todo-list">
+
+      <Task Item id="ItemList"> 
+      
+      <div class="todo-item completed">
+        <input type="checkbox" checked />
+        <span>Design dashboard UI</span>
+        <button class="delete">✕</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="./dashboard.js"></script>
+
+</body>
+</html>
