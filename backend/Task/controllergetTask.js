@@ -1,21 +1,15 @@
 
+const {getDaTA} = require('../database/Database');
 
-const data = require('./controllerTask')
-
-
- const getTask = (req,res)=>{
-    console.log("datasend")
+ const getTask = async(req,res)=>{
+    const data = await getDaTA();
 
     return res.status(200).json(
-        data.dataBase
+        data
 
     )
        
 
-        
-    
-
-    
 }
 
 
